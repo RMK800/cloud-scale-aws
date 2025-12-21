@@ -1,5 +1,4 @@
 # Cloud Scale AWS
-
 A scalable cloud management application built with **React**, **TypeScript**, and **Vite**.  
 This project allows you to manage multi-region cloud infrastructure with auto-scaling, load balancers, and other AWS-like services in a simple interface.
 
