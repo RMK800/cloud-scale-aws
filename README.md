@@ -20,7 +20,6 @@ This project allows you to manage multi-region cloud infrastructure with auto-sc
 git clone git@github.com:hesbonangwenyi606/cloud-scale-aws.git
 cd cloud-scale-aws
 Install dependencies:
-
 **npm install**
 Run the development server:
 
