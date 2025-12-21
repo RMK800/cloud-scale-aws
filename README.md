@@ -32,5 +32,5 @@ To create a production build:
 **npm run build**
 The output will be in the dist folder, ready for deployment.
 
-License
+##License
 This project is licensed under the MIT License.
