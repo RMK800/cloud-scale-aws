@@ -29,7 +29,7 @@ The app will be available at http://localhost:5173.
 
 Build
 To create a production build:
-npm run build
+npm run build**
 The output will be in the dist folder, ready for deployment.
 License
 This project is licensed under the MIT License.
