@@ -1,9 +1,18 @@
-import express from "express";
-import { getOverview, createSnapshot } from "../controllers/infrastructureController.js";
+import mongoose from "mongoose";
 
-const router = express.Router();
+const InfrastructureSchema = new mongoose.Schema({
+  totalInstances: Number,
+  activeLoadBalancers: Number,
+  lambdaInvocations: Number,
+  monthlyCost: Number,
+  avgResponseTime: Number,
+  uptime: Number,
+  regions: Array,
+  createdAt: {
+    type: Date,
+    default: Date.now
+  }
+});
 
-router.get("/overview", getOverview);
-router.post("/snapshot", createSnapshot);
+export default mongoose.model("Infrastructure", InfrastructureSchema);
 
-export default router;
