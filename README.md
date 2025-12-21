@@ -4,7 +4,6 @@ A scalable cloud management application built with **React**, **TypeScript**, an
 This project allows you to manage multi-region cloud infrastructure with auto-scaling, load balancers, and other AWS-like services in a simple interface.
 
 ## Features
-
 - Manage multiple cloud regions
 - Add and configure load balancers
 - View infrastructure stats with charts
